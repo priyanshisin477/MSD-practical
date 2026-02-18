@@ -1,0 +1,14 @@
+<div class="container">
+ <h2>Student Record</h2>
+ <input [(ngModel)]="student.name" placeholder="Name">
+ <input [(ngModel)]="student.roll" placeholder="Roll No">
+ <input [(ngModel)]="student.class" placeholder="Class">
+ <button (click)="add()" [disabled]="saving">
+ {{ saving ? 'Saving...' : 'Add Student' }}
+ </button>
+ <ul>
+ <li *ngFor="let s of students">
+ {{ s.name }} - {{ s.roll }} - {{ s.class }}
+ </li>
+ </ul>
+</div>

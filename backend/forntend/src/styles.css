@@ -1,0 +1,63 @@
+/* You can add global styles to this file, and also import other style files */
+/* Reset & base */
+body {
+ font-family: Arial, Helvetica, sans-serif;
+ background-color: #f4f6f8;
+ margin: 0;
+ padding: 0;
+}
+/* Main container */
+app-root {
+ display: flex;
+ justify-content: center;
+ margin-top: 40px;
+}
+/* Card style */
+.container {
+ background: #ffffff;
+ padding: 25px;
+ width: 350px;
+ border-radius: 6px;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+/* Heading */
+h2 {
+ text-align: center;
+ margin-bottom: 20px;
+ color: #333;
+}
+/* Input fields */
+input {
+ width: 100%;
+ padding: 8px;
+ margin-bottom: 12px;
+ border: 1px solid #ccc;
+ border-radius: 4px;
+}
+/* Button */
+button {
+ width: 100%;
+ padding: 10px;
+ background-color: #007bff;
+ border: none;
+ color: white;
+ font-size: 14px;
+ border-radius: 4px;
+ cursor: pointer;
+}
+button:hover {
+ background-color: #0056b3;
+}
+/* List */
+ul {
+ list-style-type: none;
+ padding: 0;
+ margin-top: 20px;
+}
+li {
+ background: #f1f1f1;
+ padding: 8px;
+ margin-bottom: 8px;
+ border-radius: 4px;
+ font-size: 14px;
+}
